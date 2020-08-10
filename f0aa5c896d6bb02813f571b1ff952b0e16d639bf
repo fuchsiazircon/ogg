@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a933f417_811a1454",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 5275
+      },
+      "writtenOn": "2020-08-10T07:15:56Z",
+      "side": 1,
+      "message": "Why __FUCHSIA__ rather than __Fuchsia__ ?  The latter is set by the compiler...",
+      "revId": "f0aa5c896d6bb02813f571b1ff952b0e16d639bf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
