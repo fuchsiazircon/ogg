@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a8c547f6_f3e4fb69",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-23T22:22:53Z",
+      "side": 1,
+      "message": "Would be possible to include `TODO(47041): `? This is to make sure we track all UBSan issues.",
+      "range": {
+        "startLine": 20,
+        "startChar": 2,
+        "endLine": 20,
+        "endChar": 5
+      },
+      "revId": "9e0b9b66783edee86a379eae6bc9f1e8976ce42f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
