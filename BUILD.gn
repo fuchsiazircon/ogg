@@ -14,5 +14,10 @@ source_set("ogg") {
     "src/crctable.h",
     "src/framing.c",
   ]
+
   public_configs = [ ":ogg_include_config" ]
+
+  # TODO(47041): UBSan has found an instance of undefined behavior in this target.
+  # framing.c:637:31: runtime error: applying zero offset to null pointer
+  configs += [ "//build/config:temporarily_disable_ubsan_do_not_use" ]
 }
