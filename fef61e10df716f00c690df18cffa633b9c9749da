@@ -34,6 +34,24 @@
       "revId": "fef61e10df716f00c690df18cffa633b9c9749da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ea28ea8_201dec1c",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2020-09-27T04:25:37Z",
+      "side": 1,
+      "message": "I could also remove the TODO on the UBSan suppression.",
+      "parentUuid": "0d303b60_4fb2fecf",
+      "revId": "fef61e10df716f00c690df18cffa633b9c9749da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
