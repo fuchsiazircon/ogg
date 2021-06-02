@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfc4290f_dd518a04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46442
+      },
+      "writtenOn": "2021-06-02T15:12:00Z",
+      "side": 1,
+      "message": "Same here, can you add dalesat@ too? Thanks!",
+      "revId": "bc1b2356b4c16304bf2125639b8ac14952d1983c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
